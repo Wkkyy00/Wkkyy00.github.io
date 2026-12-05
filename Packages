@@ -10842,23 +10842,6 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: CopylogX
 
-Package: com.wkk.copylogx111
-Version: 1.0-4
-Architecture: iphoneos-arm64
-Maintainer: wkk
-Depends: sudo
-Filename: ./debs/com.wkk.copylogx111_1.0-4_iphoneos-arm64.deb
-Size: 1020
-MD5sum: 3bda453abb5cc43503dcb40ec1ee512b
-SHA1: dace5bab227e22d4ede9d73a4688854e1be688d6
-SHA256: 3f152db82cc6944254679819922db8340d9c6574465b386d3e34cead69a037ab
-Section: 插件配置
-Description: 一款可以拷贝文件/图片/文本/屏蔽越狱使用且支持 iOS15-17 Dopamine/relaxin 越狱的剪贴板，诸多功能自定义程度高，付费群使用。联系微信：chn137
-Tag: cydia::commercial
-Author: wkk
-Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
-Name: CopylogX
-
 Package: com.wkk.cornbar
 Version: 1.1.0
 Architecture: iphoneos-arm64
@@ -16103,23 +16086,6 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: KeyboardX
 
-Package: com.wkk.keyboardx111
-Version: 1.0-4
-Architecture: iphoneos-arm64
-Maintainer: wkk
-Depends: sudo
-Filename: ./debs/com.wkk.keyboardx111_1.0-4_iphoneos-arm64.deb
-Size: 1032
-MD5sum: f28e0677cf2b6890615969aa66c83cfe
-SHA1: 6371e9cfb84276ae17a24648e30395156e9c3282
-SHA256: 1c5f017f66d4a03b2235bf75e1e66b35da44364d170afdebec5548ccb2f1016f
-Section: 插件配置
-Description: 一款仅支持15-17Dopamine/relaxin 越狱的使用的键盘多功能调整插件，诸多功能自定义程度高，并且支持所有三方输入法候选词颜色渐变，付费群使用。联系微信：chn137
-Tag: cydia::commercial
-Author: wkk
-Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
-Name: KeyboardX
-
 Package: com.wkk.keyroundxxxx
 Version: 1.1-3
 Architecture: iphoneos-arm64
@@ -19305,23 +19271,6 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/05/24/565d1c832919445be395db0b02f6a39c.png
 Name: 汽水音乐NoBottombar
 
-Package: com.wkk.qugg111
-Version: 1.0-4
-Architecture: iphoneos-arm64
-Maintainer: wkk
-Depends: sudo
-Filename: ./debs/com.wkk.qugg111_1.0-4_iphoneos-arm64.deb
-Size: 984
-MD5sum: 78903f5f093d10ba4f4ef61b8b922480
-SHA1: a629d56c524fe8221c49f54ddeee7069b3658a4a
-SHA256: 65bff9e128f3fbc8552522ba4337b81a50b27674bf183beb9386ddb2511bd391
-Section: 插件配置
-Description: 付费群可用，涵盖市面上全部主流 app 去开屏广告/去应用内广告（别拿单纯去开屏广告比 没得比 去广告不止开屏广告）联系微信：chn137
-Tag: cydia::commercial
-Author: wkk
-Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
-Name: 去广告200+
-
 Package: com.wkk.quickprefs
 Version: 1.3.3-1
 Architecture: iphoneos-arm64
@@ -20969,23 +20918,6 @@ SHA1: cde9ea566369287c4b218a317939e1500c7a3696
 SHA256: 9c5f883b2a93e624bb6be93b1b80a58b1c1f33b20d376c653f93412215e5a6b8
 Section: Tweaks
 Description: cool
-Author: wkk
-Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
-Name: SystemX
-
-Package: com.wkk.systemx111
-Version: 1.0-4
-Architecture: iphoneos-arm64
-Maintainer: wkk
-Depends: sudo
-Filename: ./debs/com.wkk.systemx111_1.0-4_iphoneos-arm64.deb
-Size: 980
-MD5sum: 65f614e55453b46955a4ad5ad4b95735
-SHA1: 761d8f27482723129d3ae2b8c9c2e8cbe002c6d1
-SHA256: db76c2b21e3a5ca53879f916c621d60ed671d54d29a3078cc32718a10fa962eb
-Section: 插件配置
-Description: 一款仅支持15-17Dopamine/relaxin 越狱的使用的系统军刀插件，诸多功能自定义程度高，付费群使用。联系微信：chn137
-Tag: cydia::commercial
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: SystemX
