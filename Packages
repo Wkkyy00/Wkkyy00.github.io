@@ -15984,6 +15984,40 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2026/02/07/dacca7f3b761a15a509e6ea110815a1b.png
 Name: 口袋记账NoAds
 
+Package: com.wkk.keyboardcatx
+Version: 1.0-4
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 960
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Filename: ./debs/com.wkk.keyboardcatx_1.0-4_iphoneos-arm64e.deb
+Size: 177660
+MD5sum: 8635340520dd7d284dea1ea9a658c41f
+SHA1: 433dc5307298557377a84143ae420f32b85d4d34
+SHA256: 51966e727ca7125564d7e880b3e70a6706cfa9e71fc9fcd8ae2f353659b7a64e
+Section: Tweaks
+Description: cool
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: 键盘小猫
+
+Package: com.wkk.keyboardcatx
+Version: 1.0-4
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 960
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Filename: ./debs/com.wkk.keyboardcatx_1.0-4_iphoneos-arm64.deb
+Size: 179986
+MD5sum: 13cedb04246f73577fdbaa52983328c5
+SHA1: c26af8c2e43dfd9ac3f52236b4ad06c3e9d4c598
+SHA256: 42ace5fe5eff3a0deb4ddf31d95086704805e39cd93d593b7b38f0b4b0096d3a
+Section: Tweaks
+Description: cool
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: 键盘小猫
+
 Package: com.wkk.keyboardx111
 Version: 1.0-4
 Architecture: iphoneos-arm64
