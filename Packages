@@ -20894,12 +20894,12 @@ Installed-Size: 2792
 Depends: mobilesubstrate, preferenceloader
 Conflicts: com.wkk.clockglass
 Filename: ./debs/com.wkk.systembox_1.5-8end_iphoneos-arm64.deb
-Size: 636580
-MD5sum: b4ce46d3efc874b585be96b8f14371d0
-SHA1: 51b8fa84af50501b4a0bc45539b6a7abdc55a6f9
-SHA256: a96100c23e8a144eba875bee0a99f9c702616d180e1d3325dbd351adb78cec91
+Size: 596708
+MD5sum: f2bace1bebc75ba724e55d5c004c97bd
+SHA1: 6febd927f3fba89b1cabaab13cad0fc7dcc8d687
+SHA256: 94b8bbdb8599dadd6e3cbb0bbca58092ac1aaed33993ac6fdd4c0139c2570b6e
 Section: Tweaks
-Description: cool
+Description: 系统军刀不支持15系统。
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: SystemX
@@ -20912,12 +20912,12 @@ Installed-Size: 2792
 Depends: mobilesubstrate, preferenceloader
 Conflicts: com.wkk.clockglass
 Filename: ./debs/com.wkk.systembox_1.5-8end_iphoneos-arm64e.deb
-Size: 630968
-MD5sum: 4cbac8f77e8f110205314356e982a38c
-SHA1: cde9ea566369287c4b218a317939e1500c7a3696
-SHA256: 9c5f883b2a93e624bb6be93b1b80a58b1c1f33b20d376c653f93412215e5a6b8
+Size: 590900
+MD5sum: ad6ad0008ec904674c6fdd0d41d91a23
+SHA1: 67ca39b87a7fa5415636cb7754eca19bc47d6a0f
+SHA256: 13a1052b26b2cee2ae4f2c2d76e2ee86a6dcf5095bd6b242e6087a791bbd055a
 Section: Tweaks
-Description: cool
+Description: 系统军刀不支持15系统。
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: SystemX
