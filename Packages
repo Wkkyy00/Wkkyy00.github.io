@@ -16392,6 +16392,40 @@ Author: b4db1r3
 Icon: https://sini921.github.io/repo/sileodepiction/icon/kuku.png
 Name: KuKu Reborn
 
+Package: com.wkk.kunicondance
+Version: 1.0-1
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 352
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.wkk.kunicondance_1.0-1_iphoneos-arm64.deb
+Size: 63436
+MD5sum: 41355865def971b442838f11f6f5940a
+SHA1: 03468a987c87957952bf55248aa182f2fdcf8558
+SHA256: aae13b2a05285d6d6e4066fb1912bc1b9c13af7bdde163cd86352ee99c12477a
+Section: Tweaks
+Description: 爱坤跳舞。触发方式：摇晃一下手机。
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: KunIconDance
+
+Package: com.wkk.kunicondance
+Version: 1.0-1
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 352
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.wkk.kunicondance_1.0-1_iphoneos-arm64e.deb
+Size: 63360
+MD5sum: bbdd8290550d0fe3a74035b5efd8e236
+SHA1: d988258e7e9e3870d0f0b5cfdeedcfc86c7b0111
+SHA256: 6a1b7e970061b9b67a56fdf0ba0660ec335b02eb55a994be012a03ba0d999f1b
+Section: Tweaks
+Description: 爱坤跳舞。触发方式：摇晃一下手机。
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: KunIconDance
+
 Package: com.wkk.latchkey
 Version: 2.3.3
 Architecture: iphoneos-arm64
