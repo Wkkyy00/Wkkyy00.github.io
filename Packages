@@ -23208,6 +23208,40 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/01/01/95a2f7dd7e6f2a540e2f53f95ae214d4.png
 Name: WeChatX
 
+Package: com.wkk.wechatx
+Version: 2.7-1
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 11084
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.wkk.wechatx_2.7-1_iphoneos-arm64e.deb
+Size: 3701752
+MD5sum: 6134cb7ae382f2599f8ffa5557fb0957
+SHA1: f11f7a4f410d5b9d12aa44e21d40a8d0e833f64e
+SHA256: b7d59aeb02cac9fe91de985548e89eab809f130d9d53fb48cbb60fa86ce9bc31
+Section: 微信插件
+Description: 一个新生代的插件，主打自由定义与实用为主，更多功能由群友集思广益，功能180+，自定义程度拉满的WeChat 插件，实用功能直接拉满占比百分之95，任何功能都可以提/定制皆可，单独授权50，进付费群依然可用。如果你想实现自己想要的功能，有更好的想法，欢迎来我的付费群玩。wx号：chn137
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/01/01/95a2f7dd7e6f2a540e2f53f95ae214d4.png
+Name: WeChatX
+
+Package: com.wkk.wechatx
+Version: 2.7-1
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 10872
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.wkk.wechatx_2.7-1_iphoneos-arm64.deb
+Size: 3684190
+MD5sum: 06844ac73ef0c3a16efc78e3421052ae
+SHA1: 3a5552478a028f134f25770fec16798eadabf50c
+SHA256: 281ce560983007fac0b6139740c1366864696f4dc7830ad39f734f03cb0c498e
+Section: 微信插件
+Description: 一个新生代的插件，主打自由定义与实用为主，更多功能由群友集思广益，功能180+，自定义程度拉满的WeChat 插件，实用功能直接拉满占比百分之95，任何功能都可以提/定制皆可，单独授权50，进付费群依然可用。如果你想实现自己想要的功能，有更好的想法，欢迎来我的付费群玩。wx号：chn137
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/01/01/95a2f7dd7e6f2a540e2f53f95ae214d4.png
+Name: WeChatX
+
 Package: com.wkk.weibohook
 Version: 1.0
 Architecture: iphoneos-arm64
